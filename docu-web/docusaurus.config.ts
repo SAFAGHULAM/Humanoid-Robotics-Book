@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'My Site',
+  title: 'My Book',
   tagline: 'Dinosaurs are cool',
   favicon: 'img/favicon.ico',
 
@@ -52,6 +52,7 @@ const config: Config = {
             type: ['rss', 'atom'],
             xslt: true,
           },
+          authorsMapPath: 'authors.yml',
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
@@ -75,7 +76,7 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'My Site',
+      title: 'Home',
       logo: {
         alt: 'My Site Logo',
         src: 'img/logo.svg',
@@ -85,7 +86,7 @@ const config: Config = {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: 'Tutorial',
+          label: 'Modules',
         },
         {to: '/blog', label: 'Blog', position: 'left'},
         {
@@ -99,11 +100,23 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: 'Docs',
+          title: 'Modules',
           items: [
             {
-              label: 'Tutorial',
-              to: '/docs/intro',
+              label: 'Module 1: ROS 2',
+              to: '/docs/module1/chapter1',
+            },
+            {
+              label: 'Module 2: Gazebo & Unity',
+              to: '/docs/module2/chapter4',
+            },
+            {
+              label: 'Module 3: NVIDIA Isaac',
+              to: '/docs/module3/chapter7',
+            },
+            {
+              label: 'Module 4: VLA',
+              to: '/docs/module4/chapter10',
             },
           ],
         },
@@ -131,14 +144,10 @@ const config: Config = {
               label: 'Blog',
               to: '/blog',
             },
-            {
-              label: 'GitHub',
-              href: 'https://github.com/facebook/docusaurus',
-            },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Humanoid Robotics Book. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,
